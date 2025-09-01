@@ -1,0 +1,201 @@
+SKU,nome,categoria,fabricante,preco_custo,lead_time_dias,status
+SKU-0001,Sequi 1,Higiene,Novais S/A,878.8,7,Ativo
+SKU-0002,Molestiae 2,Eletrônicos,Borges S.A.,77.14,30,Ativo
+SKU-0003,Eligendi 3,Higiene,Fernandes e Filhos,345.48,7,Ativo
+SKU-0004,Similique 4,Moda,Novais,955.47,15,Ativo
+SKU-0005,Id 5,Eletrônicos,Vasconcelos e Filhos,928.66,30,Ativo
+SKU-0006,Delectus 6,Moda,Mendonça,959.64,15,Ativo
+SKU-0007,Animi 7,Alimentos,Silva,497.07,10,Ativo
+SKU-0008,Maxime 8,Higiene,Câmara,667.25,7,Ativo
+SKU-0009,Velit 9,Alimentos,Moura S/A,872.46,10,Ativo
+SKU-0010,Eius 10,Higiene,Caldeira Barbosa S.A.,266.62,7,Ativo
+SKU-0011,Odio 11,Brinquedos,Pimenta,436.53,12,Ativo
+SKU-0012,Distinctio 12,Móveis,da Rocha,765.06,25,Ativo
+SKU-0013,Est 13,Móveis,Porto Ltda.,222.48,25,Ativo
+SKU-0014,Iusto 14,Brinquedos,Moraes,770.67,12,Ativo
+SKU-0015,Dolorum 15,Brinquedos,Fogaça,83.04,12,Ativo
+SKU-0016,Necessitatibus 16,Higiene,Rios Ltda.,925.72,7,Ativo
+SKU-0017,Ex 17,Eletrônicos,da Luz,255.77,30,Ativo
+SKU-0018,Molestiae 18,Eletrônicos,Garcia,98.0,30,Descontinuado
+SKU-0019,Illo 19,Alimentos,Moura,532.96,10,Ativo
+SKU-0020,Laborum 20,Brinquedos,Duarte,83.94,12,Ativo
+SKU-0021,Tenetur 21,Móveis,Sousa Vieira S/A,169.0,25,Ativo
+SKU-0022,Sapiente 22,Móveis,Novais S/A,693.95,25,Ativo
+SKU-0023,A 23,Moda,Marques Vieira Ltda.,339.89,15,Ativo
+SKU-0024,Exercitationem 24,Higiene,Pimenta Cavalcanti S.A.,255.11,7,Ativo
+SKU-0025,Recusandae 25,Móveis,Pires Ltda.,58.98,25,Ativo
+SKU-0026,Ullam 26,Móveis,Fonseca S/A,541.45,25,Ativo
+SKU-0027,Aperiam 27,Higiene,Farias,112.85,7,Ativo
+SKU-0028,Voluptates 28,Higiene,Borges,557.0,7,Ativo
+SKU-0029,Vel 29,Higiene,Freitas e Filhos,181.21,7,Ativo
+SKU-0030,Corporis 30,Brinquedos,Sousa,707.73,12,Ativo
+SKU-0031,Sint 31,Moda,Camargo,989.78,15,Ativo
+SKU-0032,Ducimus 32,Eletrônicos,Cavalcante,914.31,30,Ativo
+SKU-0033,Nesciunt 33,Brinquedos,Melo Camargo S/A,770.09,12,Ativo
+SKU-0034,Similique 34,Móveis,Peixoto,281.59,25,Ativo
+SKU-0035,Ea 35,Alimentos,Siqueira,249.51,10,Ativo
+SKU-0036,Dignissimos 36,Higiene,Nogueira Sales S.A.,204.74,7,Descontinuado
+SKU-0037,Minima 37,Alimentos,Melo,330.01,10,Ativo
+SKU-0038,Error 38,Alimentos,Araújo,970.3,10,Ativo
+SKU-0039,Ullam 39,Alimentos,da Conceição,501.73,10,Ativo
+SKU-0040,Officia 40,Eletrônicos,Pacheco Sampaio - EI,903.66,30,Ativo
+SKU-0041,Corporis 41,Alimentos,Souza Ltda.,96.38,10,Ativo
+SKU-0042,Voluptatum 42,Brinquedos,Monteiro Albuquerque S.A.,555.56,12,Ativo
+SKU-0043,Laudantium 43,Móveis,Andrade S.A.,113.93,25,Ativo
+SKU-0044,Alias 44,Móveis,Teixeira,360.89,25,Ativo
+SKU-0045,Illo 45,Brinquedos,Fonseca Lima e Filhos,962.4,12,Ativo
+SKU-0046,Fugiat 46,Brinquedos,Silveira S.A.,741.73,12,Ativo
+SKU-0047,Sed 47,Brinquedos,Martins,30.72,12,Ativo
+SKU-0048,Libero 48,Alimentos,Barros,694.7,10,Ativo
+SKU-0049,Mollitia 49,Brinquedos,Lopes,622.88,12,Ativo
+SKU-0050,Voluptatem 50,Moda,Guerra da Mata e Filhos,639.06,15,Ativo
+SKU-0051,Nemo 51,Brinquedos,Nogueira,937.89,12,Ativo
+SKU-0052,Nobis 52,Moda,Farias,214.69,15,Ativo
+SKU-0053,Ad 53,Eletrônicos,Nunes S/A,961.44,30,Ativo
+SKU-0054,Numquam 54,Moda,Viana Ltda.,909.35,15,Ativo
+SKU-0055,Iusto 55,Higiene,Cardoso,354.93,7,Ativo
+SKU-0056,Possimus 56,Higiene,Oliveira,271.09,7,Descontinuado
+SKU-0057,Voluptate 57,Higiene,da Paz Leão S/A,362.24,7,Ativo
+SKU-0058,Consectetur 58,Eletrônicos,Lopes Ferreira - ME,537.6,30,Ativo
+SKU-0059,Similique 59,Móveis,da Mata - EI,343.01,25,Ativo
+SKU-0060,Laudantium 60,Brinquedos,Câmara,437.44,12,Ativo
+SKU-0061,Suscipit 61,Higiene,Rocha,312.58,7,Ativo
+SKU-0062,Amet 62,Eletrônicos,Peixoto Castro - ME,952.54,30,Ativo
+SKU-0063,Voluptate 63,Alimentos,Mendes,122.48,10,Descontinuado
+SKU-0064,Architecto 64,Moda,Rezende Rezende - EI,646.77,15,Descontinuado
+SKU-0065,Iusto 65,Higiene,Gonçalves,264.87,7,Ativo
+SKU-0066,Magnam 66,Moda,Andrade e Filhos,923.81,15,Ativo
+SKU-0067,Praesentium 67,Higiene,Sousa Lima e Filhos,305.78,7,Ativo
+SKU-0068,Reprehenderit 68,Móveis,Fernandes Monteiro - ME,514.22,25,Ativo
+SKU-0069,Accusamus 69,Móveis,Barros,870.32,25,Ativo
+SKU-0070,Nam 70,Alimentos,Guerra Ltda.,70.62,10,Ativo
+SKU-0071,Delectus 71,Eletrônicos,Sales,576.01,30,Ativo
+SKU-0072,Eligendi 72,Moda,Cavalcanti,95.13,15,Ativo
+SKU-0073,Tenetur 73,Moda,Montenegro S.A.,16.34,15,Ativo
+SKU-0074,Sequi 74,Alimentos,Fonseca,531.92,10,Ativo
+SKU-0075,Sed 75,Alimentos,Cardoso,75.72,10,Ativo
+SKU-0076,Id 76,Moda,da Conceição,882.43,15,Descontinuado
+SKU-0077,Pariatur 77,Eletrônicos,da Conceição,96.21,30,Ativo
+SKU-0078,Laboriosam 78,Moda,Porto,208.08,15,Ativo
+SKU-0079,Voluptates 79,Móveis,Gomes Abreu Ltda.,582.49,25,Ativo
+SKU-0080,Commodi 80,Higiene,Gomes,202.05,7,Ativo
+SKU-0081,Voluptatum 81,Moda,Lopes,688.16,15,Ativo
+SKU-0082,Porro 82,Eletrônicos,Azevedo,941.7,30,Ativo
+SKU-0083,Assumenda 83,Eletrônicos,Vieira Pastor e Filhos,336.93,30,Descontinuado
+SKU-0084,Quod 84,Móveis,Costela,273.42,25,Ativo
+SKU-0085,Cumque 85,Higiene,da Conceição Ltda.,456.78,7,Ativo
+SKU-0086,Quasi 86,Móveis,Sampaio S.A.,666.17,25,Ativo
+SKU-0087,Voluptate 87,Móveis,Silva,776.83,25,Ativo
+SKU-0088,Aliquam 88,Brinquedos,da Rosa Aragão S.A.,881.99,12,Ativo
+SKU-0089,Quas 89,Brinquedos,Lopes,791.92,12,Ativo
+SKU-0090,Quaerat 90,Higiene,Macedo Ramos e Filhos,664.15,7,Ativo
+SKU-0091,Nemo 91,Higiene,Teixeira,81.65,7,Ativo
+SKU-0092,Provident 92,Móveis,Sampaio e Filhos,600.71,25,Ativo
+SKU-0093,Tempore 93,Brinquedos,Pereira,852.18,12,Ativo
+SKU-0094,Quidem 94,Brinquedos,Mendes Machado S.A.,326.68,12,Ativo
+SKU-0095,Consequatur 95,Brinquedos,Aparecida S.A.,550.78,12,Ativo
+SKU-0096,Officia 96,Brinquedos,Gomes,991.46,12,Ativo
+SKU-0097,Porro 97,Eletrônicos,Caldeira Duarte - EI,175.8,30,Ativo
+SKU-0098,Laudantium 98,Alimentos,Cirino da Cunha S.A.,673.56,10,Ativo
+SKU-0099,Voluptas 99,Eletrônicos,Fogaça Almeida - EI,973.87,30,Ativo
+SKU-0100,Rem 100,Brinquedos,Pereira Campos - ME,37.22,12,Ativo
+SKU-0101,Animi 101,Móveis,Mendes,858.94,25,Ativo
+SKU-0102,Iure 102,Eletrônicos,Nunes,990.12,30,Ativo
+SKU-0103,Ab 103,Brinquedos,Cavalcanti e Filhos,779.09,12,Ativo
+SKU-0104,Dolores 104,Eletrônicos,Pastor,341.12,30,Descontinuado
+SKU-0105,Molestias 105,Alimentos,Sales,190.9,10,Ativo
+SKU-0106,Reprehenderit 106,Eletrônicos,Albuquerque Brito S/A,245.28,30,Ativo
+SKU-0107,Autem 107,Móveis,Ramos,715.12,25,Ativo
+SKU-0108,Sunt 108,Alimentos,Novais,52.02,10,Ativo
+SKU-0109,Necessitatibus 109,Eletrônicos,Peixoto,134.04,30,Ativo
+SKU-0110,Id 110,Eletrônicos,Pires,128.75,30,Ativo
+SKU-0111,Delectus 111,Eletrônicos,Moreira,921.21,30,Ativo
+SKU-0112,Et 112,Móveis,Azevedo,218.76,25,Ativo
+SKU-0113,Occaecati 113,Eletrônicos,da Luz Duarte Ltda.,47.01,30,Ativo
+SKU-0114,Fugit 114,Móveis,Nascimento e Filhos,623.47,25,Ativo
+SKU-0115,Molestiae 115,Higiene,da Paz Borges - ME,852.29,7,Ativo
+SKU-0116,Ullam 116,Eletrônicos,da Rocha,179.09,30,Ativo
+SKU-0117,Eveniet 117,Alimentos,Teixeira - ME,980.39,10,Ativo
+SKU-0118,Quae 118,Higiene,Garcia,543.35,7,Ativo
+SKU-0119,Fugiat 119,Higiene,da Mota Ltda.,617.28,7,Ativo
+SKU-0120,Repudiandae 120,Móveis,Garcia Campos e Filhos,47.6,25,Ativo
+SKU-0121,Iste 121,Alimentos,Santos,613.16,10,Ativo
+SKU-0122,Occaecati 122,Eletrônicos,da Mata S/A,194.03,30,Ativo
+SKU-0123,Est 123,Eletrônicos,Cardoso Novais - ME,841.12,30,Ativo
+SKU-0124,Dolorum 124,Eletrônicos,Cavalcante Peixoto Ltda.,29.01,30,Ativo
+SKU-0125,Deserunt 125,Eletrônicos,Freitas Vasconcelos S.A.,349.05,30,Ativo
+SKU-0126,Aut 126,Alimentos,Aragão,729.72,10,Ativo
+SKU-0127,Nostrum 127,Eletrônicos,Sales,84.07,30,Ativo
+SKU-0128,Iusto 128,Eletrônicos,Moraes Mendes S.A.,237.64,30,Ativo
+SKU-0129,Itaque 129,Moda,Lima - EI,182.28,15,Ativo
+SKU-0130,Laborum 130,Brinquedos,da Luz Fernandes S/A,591.85,12,Ativo
+SKU-0131,Excepturi 131,Moda,Vasconcelos Borges S/A,972.96,15,Ativo
+SKU-0132,Aliquam 132,Higiene,Costela Sales S/A,14.23,7,Descontinuado
+SKU-0133,Cum 133,Higiene,da Cunha,557.7,7,Ativo
+SKU-0134,Dignissimos 134,Alimentos,Silveira,294.25,10,Ativo
+SKU-0135,Voluptate 135,Brinquedos,Cirino,620.93,12,Ativo
+SKU-0136,Minima 136,Moda,Fonseca,898.47,15,Descontinuado
+SKU-0137,Officia 137,Eletrônicos,Camargo,753.41,30,Descontinuado
+SKU-0138,Harum 138,Móveis,Campos - ME,622.16,25,Ativo
+SKU-0139,Tenetur 139,Móveis,Campos Pacheco e Filhos,281.86,25,Ativo
+SKU-0140,Illum 140,Brinquedos,da Rosa e Filhos,188.47,12,Ativo
+SKU-0141,Maxime 141,Alimentos,Leão,142.21,10,Ativo
+SKU-0142,Mollitia 142,Higiene,Moura S.A.,233.63,7,Ativo
+SKU-0143,Reiciendis 143,Brinquedos,da Costa Cavalcanti - ME,968.05,12,Ativo
+SKU-0144,Unde 144,Alimentos,Sousa - EI,526.65,10,Ativo
+SKU-0145,Blanditiis 145,Alimentos,Gonçalves e Filhos,764.92,10,Ativo
+SKU-0146,Laboriosam 146,Eletrônicos,Guerra Carvalho S/A,413.65,30,Ativo
+SKU-0147,Laboriosam 147,Alimentos,Cardoso Rodrigues e Filhos,832.98,10,Ativo
+SKU-0148,Molestiae 148,Alimentos,Albuquerque,160.63,10,Descontinuado
+SKU-0149,Aliquam 149,Móveis,Moreira - EI,245.98,25,Descontinuado
+SKU-0150,Ad 150,Móveis,Monteiro Fernandes - ME,794.79,25,Ativo
+SKU-0151,Cumque 151,Eletrônicos,Melo,182.26,30,Ativo
+SKU-0152,Sint 152,Móveis,da Mota,737.41,25,Ativo
+SKU-0153,Cumque 153,Higiene,Silva,840.86,7,Ativo
+SKU-0154,Consectetur 154,Brinquedos,Almeida Ltda.,638.56,12,Ativo
+SKU-0155,Dolorem 155,Brinquedos,Moura S/A,37.13,12,Ativo
+SKU-0156,Accusantium 156,Eletrônicos,Silva - EI,101.15,30,Ativo
+SKU-0157,Explicabo 157,Brinquedos,Pastor,790.54,12,Ativo
+SKU-0158,Aspernatur 158,Alimentos,Melo Ltda.,584.88,10,Descontinuado
+SKU-0159,Harum 159,Móveis,da Cruz,276.46,25,Ativo
+SKU-0160,Perferendis 160,Moda,Costela Siqueira S.A.,763.74,15,Ativo
+SKU-0161,Cum 161,Moda,Borges e Filhos,961.08,15,Ativo
+SKU-0162,Omnis 162,Brinquedos,da Paz Casa Grande - ME,248.51,12,Ativo
+SKU-0163,Consequatur 163,Eletrônicos,Almeida Ltda.,952.27,30,Ativo
+SKU-0164,Sunt 164,Eletrônicos,Porto,590.03,30,Ativo
+SKU-0165,Amet 165,Higiene,Lopes,706.31,7,Ativo
+SKU-0166,Dicta 166,Alimentos,Silva - EI,867.49,10,Ativo
+SKU-0167,Quam 167,Moda,Oliveira,834.89,15,Ativo
+SKU-0168,Esse 168,Moda,Abreu,94.3,15,Ativo
+SKU-0169,Autem 169,Moda,das Neves S.A.,402.24,15,Ativo
+SKU-0170,Ab 170,Brinquedos,Montenegro Lopes S.A.,311.95,12,Ativo
+SKU-0171,Molestiae 171,Moda,Casa Grande e Filhos,183.68,15,Ativo
+SKU-0172,Dolore 172,Moda,Araújo,191.5,15,Ativo
+SKU-0173,Nulla 173,Móveis,Albuquerque S.A.,92.3,25,Ativo
+SKU-0174,Accusamus 174,Móveis,Camargo Barros Ltda.,842.7,25,Ativo
+SKU-0175,Eos 175,Móveis,Oliveira,159.64,25,Ativo
+SKU-0176,Accusamus 176,Alimentos,Cunha e Filhos,894.26,10,Ativo
+SKU-0177,Ea 177,Moda,Moraes,531.49,15,Descontinuado
+SKU-0178,Rerum 178,Alimentos,Barros e Filhos,307.47,10,Ativo
+SKU-0179,Saepe 179,Móveis,Silva,985.28,25,Ativo
+SKU-0180,Veniam 180,Móveis,Pastor Ltda.,292.98,25,Ativo
+SKU-0181,Blanditiis 181,Móveis,Andrade,368.78,25,Ativo
+SKU-0182,Quidem 182,Eletrônicos,Nunes Cardoso e Filhos,370.38,30,Descontinuado
+SKU-0183,Quis 183,Móveis,Aparecida,971.44,25,Ativo
+SKU-0184,Odit 184,Alimentos,Novaes e Filhos,57.4,10,Ativo
+SKU-0185,Laudantium 185,Alimentos,Mendonça,812.94,10,Ativo
+SKU-0186,Omnis 186,Brinquedos,da Cunha Fonseca S.A.,802.56,12,Ativo
+SKU-0187,Tenetur 187,Moda,Dias Correia Ltda.,942.08,15,Ativo
+SKU-0188,Iste 188,Brinquedos,Farias Silva - ME,881.72,12,Ativo
+SKU-0189,Atque 189,Brinquedos,Pereira e Filhos,700.84,12,Ativo
+SKU-0190,Praesentium 190,Brinquedos,Leão S.A.,662.43,12,Ativo
+SKU-0191,Enim 191,Higiene,Vieira,411.36,7,Ativo
+SKU-0192,Ipsam 192,Alimentos,da Mata,449.96,10,Ativo
+SKU-0193,Perferendis 193,Moda,Almeida e Filhos,704.74,15,Ativo
+SKU-0194,Voluptatum 194,Moda,Silva Marques e Filhos,374.6,15,Ativo
+SKU-0195,Labore 195,Alimentos,Cardoso Sousa - ME,735.13,10,Ativo
+SKU-0196,Animi 196,Moda,Peixoto,558.11,15,Ativo
+SKU-0197,Pariatur 197,Moda,da Conceição S.A.,169.76,15,Ativo
+SKU-0198,Eveniet 198,Eletrônicos,Vasconcelos - EI,495.79,30,Ativo
+SKU-0199,Debitis 199,Brinquedos,Rocha,323.11,12,Ativo
+SKU-0200,Dolorem 200,Alimentos,Peixoto da Mota S/A,573.07,10,Ativo

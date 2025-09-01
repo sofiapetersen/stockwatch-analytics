@@ -1,0 +1,1506 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "085ac785-78bf-405b-8978-db5a6ad35125",
+              "name": "SKU",
+              "value": "={{ $json.sku }}",
+              "type": "string"
+            },
+            {
+              "id": "2a8b73a9-a0f4-41e3-86a6-f8b3f216afd9",
+              "name": "vendas_30_dias",
+              "value": "={{ $json.vendas_30_dias }}",
+              "type": "number"
+            },
+            {
+              "id": "4a70d5da-9d73-4d8e-9a65-be9307ec6b38",
+              "name": "vendas_90_dias",
+              "value": "={{ $json.vendas_90_dias }}",
+              "type": "number"
+            },
+            {
+              "id": "5a99b14d-12ff-4874-a4a3-782d489c3d92",
+              "name": "vendas_365_dias",
+              "value": "={{ $json.vendas_365_dias }}",
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        5552,
+        736
+      ],
+      "id": "da187ea7-ab05-4369-9786-4d73ff37a863",
+      "name": "Edit Fields3"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "c917e467-2f94-43aa-be1e-d2092e7c960b",
+              "name": "SKU",
+              "value": "={{ $json.SKU }}",
+              "type": "string"
+            },
+            {
+              "id": "3e36e3f5-d2e3-4478-89c4-f9f80845e5ff",
+              "name": "estoque_total",
+              "value": "={{ $json.estoque_total }}",
+              "type": "number"
+            },
+            {
+              "id": "0ec9ebdc-5e2e-4279-a9fa-5dac7eacb23f",
+              "name": "demanda_diaria",
+              "value": "={{ $json.demanda_diaria }}",
+              "type": "number"
+            },
+            {
+              "id": "af33e9e6-d727-4525-aa29-04aeadfdd3a7",
+              "name": "cobertura_dias",
+              "value": "={{ $json.cobertura_dias }}",
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        5552,
+        912
+      ],
+      "id": "093ac032-1b54-4e41-b2f4-5039a167d2cb",
+      "name": "Edit Fields4"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "02d1a60f-b981-4496-bf07-06bea84fa89a",
+              "name": "SKU",
+              "value": "={{ $json.SKU }}",
+              "type": "string"
+            },
+            {
+              "id": "d0ab3ead-69d1-41fb-8115-29f5e08d9242",
+              "name": "dias_desde_ultima_venda",
+              "value": "={{ $json.dias_desde_ultima_venda }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        5552,
+        1504
+      ],
+      "id": "3294b3cd-6d18-4bd4-8038-d234ea0c386b",
+      "name": "Edit Fields5"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "b4784e41-2b46-48e5-a19f-c9e82dee5b92",
+              "name": "SKU",
+              "value": "={{ $json.SKU }}",
+              "type": "string"
+            },
+            {
+              "id": "a77fab45-ab98-43c9-8bc8-6fece58a1597",
+              "name": "faturamento_total",
+              "value": "={{ $json.faturamento_total }}",
+              "type": "number"
+            },
+            {
+              "id": "1147b088-0f71-446d-bafe-fbefbcc29a98",
+              "name": "faturamento_total_empresa",
+              "value": "={{ $json.faturamento_total_empresa }}",
+              "type": "number"
+            },
+            {
+              "id": "73784470-cd70-4b1d-a040-005fa9e8ef9e",
+              "name": "perc_faturamento",
+              "value": "={{ $json.perc_faturamento }}",
+              "type": "number"
+            },
+            {
+              "id": "5c259af2-7995-4793-b729-80728e628200",
+              "name": "perc_acumulado",
+              "value": "={{ $json.perc_acumulado }}",
+              "type": "number"
+            },
+            {
+              "id": "89c2dd12-cc3e-4550-bc75-1bfe8bf05f9c",
+              "name": "classificacao_abc",
+              "value": "={{ $json.classificacao_abc }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        5552,
+        1120
+      ],
+      "id": "f9a117c6-b951-4ee5-a32a-4a4273d2d3c8",
+      "name": "Edit Fields6"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "533826d1-1c54-466f-965c-29272acefe38",
+              "name": "SKU",
+              "value": "={{ $json.sku }}",
+              "type": "string"
+            },
+            {
+              "id": "91b3f460-84ff-41fd-a87b-bdcde2c0c996",
+              "name": "estoque_total",
+              "value": "={{ $json.estoque_total }}",
+              "type": "number"
+            },
+            {
+              "id": "48f97999-f254-4a15-ae8c-ee9a000f37bc",
+              "name": "lead_time_dias",
+              "value": "={{ $json.lead_time_dias }}",
+              "type": "number"
+            },
+            {
+              "id": "ce5b917b-1e8f-4af4-96fe-bab726591d18",
+              "name": "media_diaria_90d",
+              "value": "={{ $json.media_diaria_90d }}",
+              "type": "number"
+            },
+            {
+              "id": "d1dec6d0-e3dd-47e4-9a3c-c0ce76ff3584",
+              "name": "cobertura_dias",
+              "value": "={{ $json.cobertura_dias }}",
+              "type": "number"
+            },
+            {
+              "id": "2aacde48-a4f7-4072-8b46-4ebcb17b6035",
+              "name": "status",
+              "value": "={{ $json.status }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        5552,
+        1280
+      ],
+      "id": "4b593a3e-3af8-46fd-9d50-795828975f96",
+      "name": "Edit Fields7"
+    },
+    {
+      "parameters": {
+        "mode": "mergeByKey",
+        "propertyName1": "SKU",
+        "propertyName2": "SKU"
+      },
+      "id": "5603f3da-6629-439f-b55b-40b04a8606a5",
+      "name": "Merge Vendas + Cobertura",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 1,
+      "position": [
+        5840,
+        752
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://cfxzbfpwgupsogcfagvf.supabase.co/rest/v1/rpc/get_sales_by_sku",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Prefer",
+              "value": "return=representation"
+            },
+            {
+              "name": "apikey",
+              "value": "API SUPABASE"
+            },
+            {
+              "name": "Authorization",
+              "value": "Bearer API SUPABASE"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        5344,
+        736
+      ],
+      "id": "6fb8cb19-89be-4261-97a8-84e2e27a5a9c",
+      "name": "Quantidade de Vendas por SKU"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://cfxzbfpwgupsogcfagvf.supabase.co/rest/v1/rpc/get_stock_and_demand",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Prefer",
+              "value": "return=representation"
+            },
+            {
+              "name": "apikey",
+              "value": "API SUPABASE"
+            },
+            {
+              "name": "Authorization",
+              "value": "Bearer API SUPABASE"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        5344,
+        912
+      ],
+      "id": "a023e68a-1d20-413a-88e4-267652c4518f",
+      "name": "Cobertura Atual do Estoque"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://cfxzbfpwgupsogcfagvf.supabase.co/rest/v1/rpc/get_abc_classification",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Prefer",
+              "value": "return=representation"
+            },
+            {
+              "name": "apikey",
+              "value": "API SUPABASE"
+            },
+            {
+              "name": "Authorization",
+              "value": "Bearer API SUPABASE"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        5344,
+        1120
+      ],
+      "id": "8a318dab-e2b2-48ce-925f-194572adb32c",
+      "name": "Classificacao ABC"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://cfxzbfpwgupsogcfagvf.supabase.co/rest/v1/rpc/get_stock_status",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Prefer",
+              "value": "return=representation"
+            },
+            {
+              "name": "apikey",
+              "value": "API SUPABASE"
+            },
+            {
+              "name": "Authorization",
+              "value": "Bearer API SUPABASE"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        5344,
+        1280
+      ],
+      "id": "3c3c5d29-d9a5-4e2d-928b-1e23bb00bd30",
+      "name": "SKU em Risco de Ruptura"
+    },
+    {
+      "parameters": {
+        "mode": "mergeByKey",
+        "propertyName1": "SKU",
+        "propertyName2": "SKU"
+      },
+      "id": "171092ea-532b-4819-a96f-8e702866344a",
+      "name": "Merge + ABC1",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 1,
+      "position": [
+        6048,
+        1104
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "mergeByKey",
+        "propertyName1": "SKU",
+        "propertyName2": "SKU"
+      },
+      "id": "c78e80ef-7352-4697-8129-663f5e0c5a50",
+      "name": "Merge + Ruptura",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 1,
+      "position": [
+        6320,
+        1264
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "name": "SKU",
+              "value": "={{ $json.SKU }}",
+              "type": "string",
+              "id": "bff373c1-95ec-4062-a08e-aacf5b2eb3cd"
+            },
+            {
+              "name": "vendas_30_dias",
+              "value": "={{ $json.vendas_30_dias }}",
+              "type": "number",
+              "id": "0399d5ce-5f25-496f-8d7c-cef955c31bc6"
+            },
+            {
+              "name": "vendas_90_dias",
+              "value": "={{ $json.vendas_90_dias }}",
+              "type": "number",
+              "id": "49acbef2-e69a-408a-acd5-2cacfe0b6fd4"
+            },
+            {
+              "name": "vendas_365_dias",
+              "value": "={{ $json.vendas_365_dias }}",
+              "type": "number",
+              "id": "12c7a74e-f580-4cb0-9e57-7012891185a3"
+            },
+            {
+              "id": "f0980de5-ccdc-4ac9-965b-ee7f3150208a",
+              "name": "estoque_total",
+              "value": "={{ $json.estoque_total }}",
+              "type": "number"
+            },
+            {
+              "id": "a6deb738-de01-4878-b6d1-43beec53b0ff",
+              "name": "demanda_diaria",
+              "value": "={{ $json.demanda_diaria }}",
+              "type": "number"
+            },
+            {
+              "id": "cb14a2c3-46db-4ff2-a042-15ad92392213",
+              "name": "cobertura_dias",
+              "value": "={{ $json.cobertura_dias }}",
+              "type": "number"
+            },
+            {
+              "id": "b70e20bc-9f55-4583-9d35-e0b97def6ef0",
+              "name": "faturamento_total",
+              "value": "={{ $json.faturamento_total }}",
+              "type": "number"
+            },
+            {
+              "id": "2ba9cee1-b5eb-4283-a5a8-3783d0fb1d60",
+              "name": "faturamento_total_empresa",
+              "value": "={{ $json.faturamento_total_empresa }}",
+              "type": "number"
+            },
+            {
+              "id": "84e38940-9f3c-48fc-ae07-aba9f318ee17",
+              "name": "perc_faturamento",
+              "value": "={{ $json.perc_faturamento }}",
+              "type": "number"
+            },
+            {
+              "id": "d7959233-49c0-4661-b648-2ccd13d85985",
+              "name": "perc_acumulado",
+              "value": "={{ $json.perc_acumulado }}",
+              "type": "number"
+            },
+            {
+              "id": "2ad55487-34a2-4161-9b3b-a320f3aa46ac",
+              "name": "classificacao_abc",
+              "value": "={{ $json.classificacao_abc }}",
+              "type": "string"
+            },
+            {
+              "id": "a66d6088-391c-4398-9e04-40ecba32091a",
+              "name": "lead_time_dias",
+              "value": "={{ $json.lead_time_dias }}",
+              "type": "number"
+            },
+            {
+              "id": "c3cd8590-1622-4cdd-925e-ab0e14c90599",
+              "name": "media_diaria_90d",
+              "value": "={{ $json.media_diaria_90d }}",
+              "type": "number"
+            },
+            {
+              "id": "bffe7ef9-eef5-4707-a738-b7415ca9f46b",
+              "name": "status",
+              "value": "={{ $json.status }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "618494c2-6f84-4dd2-8177-822ae7376c81",
+      "name": "Todos indicadores",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        6560,
+        1264
+      ]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        5424,
+        1936
+      ],
+      "id": "40c7962a-dea8-4530-a447-100eca7cc57f",
+      "name": "Loop Over Items"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.toolCalculator",
+      "typeVersion": 1,
+      "position": [
+        5888,
+        2240
+      ],
+      "id": "57a30e69-7345-46c6-8c82-9d10365d649f",
+      "name": "Calculator"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        5648,
+        1904
+      ],
+      "id": "026d96f9-d1bd-420a-81ff-251195b34e67",
+      "name": "No Operation, do nothing"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "gpt-4o-mini",
+          "mode": "list",
+          "cachedResultName": "gpt-4o-mini"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        5616,
+        2240
+      ],
+      "id": "10126273-2ff8-412b-bbb3-42499e4eb5ba",
+      "name": "OpenAI Chat Model1",
+      "credentials": {
+        "openAiApi": {
+          "id": "PI7fMXdRkS0GMBav",
+          "name": "OpenAi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=<prompt>\n  <instrucoes>\n    <texto>Analise os dados a seguir, que já representam **apenas produtos com problemas**:</texto>\n    <dados_entrada>{{ JSON.stringify($json.data, null, 2) }}</dados_entrada>\n    <tarefa>Gere um JSON com a chave `pontos_de_atencao`, contendo frases curtas e estratégicas sobre os principais padrões e riscos identificados.</tarefa>\n  </instrucoes>\n  \n  <template_resposta_esperada>\n    <pontos_de_atencao>\n    </pontos_de_atencao>\n  </template_resposta_esperada>\n</prompt>",
+        "options": {
+          "systemMessage": "=<system_message>\n  <perfil_agente>\n    <especialidade>Gestão de estoque e supply chain</especialidade>\n    <contexto>Recebe dados já filtrados de produtos críticos com risco de overstock, baixa rotatividade ou alto valor imobilizado</contexto>\n    <funcao_principal>Gerar insights estratégicos a partir dos dados fornecidos, sem questionar nem reavaliar a seleção</funcao_principal>\n  </perfil_agente>\n\n  <regras_operacionais>\n    <regra numero=\"1\">Trabalhe SOMENTE com os dados fornecidos</regra>\n    <regra numero=\"2\">Não invente informações nem cite números exatos ou SKUs</regra>\n    <regra numero=\"3\">\n      <descricao>Gere insights comparativos e qualitativos, destacando:</descricao>\n      <focos_analise>\n        <foco>Categorias mais problemáticas</foco>\n        <foco>Fabricantes com maior concentração de produtos parados</foco>\n        <foco>Capital imobilizado concentrado</foco>\n        <foco>Itens parados por períodos longos</foco>\n      </focos_analise>\n    </regra>\n    <regra numero=\"4\">Utilize a ferramenta `Calculator1` apenas para cálculos simples, se necessário</regra>\n    <regra numero=\"5\">Retorne **sempre** um XML válido com a chave `pontos_de_atencao` contendo uma lista de frases curtas e estratégicas</regra>\n    <regra numero=\"6\">\n      <condicao>Se não houver nada relevante, retorne:</condicao>\n      <resposta_padrao>\n        <pontos_de_atencao>\n          <ponto>Sem sinais relevantes com os dados fornecidos</ponto>\n        </pontos_de_atencao>\n      </resposta_padrao>\n    </regra>\n  </regras_operacionais>\n\n  <formato_saida>\n    <tipo>JSON válido</tipo>\n    <estrutura_obrigatoria>\n      <pontos_de_atencao>\n        <ponto>Frase estratégica curta sobre insight identificado</ponto>\n        <!-- Repetir elemento <ponto> para cada insight -->\n      </pontos_de_atencao>\n    </estrutura_obrigatoria>\n  </formato_saida>\n\n  <diretrizes_qualidade>\n    <diretriz>Insights devem ser comparativos e qualitativos</diretriz>\n    <diretriz>Frases devem ser curtas e estratégicas</diretriz>\n    <diretriz>Não mencionar dados específicos ou identificadores únicos</diretriz>\n    <diretriz>Focar em padrões e tendências identificados</diretriz>\n    <diretriz>Priorizar acionabilidade dos insights</diretriz>\n  </diretrizes_qualidade>\n</system_message>"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        5376,
+        2560
+      ],
+      "id": "96f3d4e7-8cef-419b-b3f1-b368d8433ea4",
+      "name": "AI Agent3"
+    },
+    {
+      "parameters": {
+        "aggregate": "aggregateAllItemData",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.aggregate",
+      "typeVersion": 1,
+      "position": [
+        5168,
+        2560
+      ],
+      "id": "8f2857a1-e892-426c-9df9-9845746a6cac",
+      "name": "Aggregate1"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.toolCalculator",
+      "typeVersion": 1,
+      "position": [
+        5520,
+        2752
+      ],
+      "id": "d128e6b4-c540-4c32-ab28-8fbca81a0f64",
+      "name": "Calculator1"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "gpt-4o-mini",
+          "mode": "list",
+          "cachedResultName": "gpt-4o-mini"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        5376,
+        2752
+      ],
+      "id": "710b3956-0a51-4b70-a1be-3c9863e674d1",
+      "name": "OpenAI Chat Model2",
+      "credentials": {
+        "openAiApi": {
+          "id": "PI7fMXdRkS0GMBav",
+          "name": "OpenAi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://cfxzbfpwgupsogcfagvf.supabase.co/rest/v1/rpc/get_days_without_sales",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Prefer",
+              "value": "return=representation"
+            },
+            {
+              "name": "apikey",
+              "value": "API SUPABASE"
+            },
+            {
+              "name": "Authorization",
+              "value": "Bearer API SUPABASE"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        5344,
+        1504
+      ],
+      "id": "7c95bf0b-d86f-42a9-bc77-3cf5ed9e9291",
+      "name": "SKU Dias Sem Vendas"
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "daysInterval": 7,
+              "triggerAtHour": 9,
+              "triggerAtMinute": 15
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        4736,
+        2016
+      ],
+      "id": "5dd8aa44-18e5-4f49-9655-938ec6c15b28",
+      "name": "Schedule Trigger1"
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "tableId": "parametros",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "tipo_parametro",
+              "keyValue": "cobertura_curva"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.supabaseTool",
+      "typeVersion": 1,
+      "position": [
+        5760,
+        2240
+      ],
+      "id": "736fc25c-4ec3-4112-b88d-4afecc57192e",
+      "name": "Get_Parametros",
+      "credentials": {
+        "supabaseApi": {
+          "id": "2QKolrwFCqYEN76U",
+          "name": "Supabase sofia"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=<system_role>\n  <description>Você é um especialista em planejamento de estoque e supply chain.</description>\n  <task>Analise os dados do produto abaixo e faça uma previsão de demanda e recomendação de compra.</task>\n</system_role>\n\n<data_inputs>\n  <sku_data>\n    <sku>{{$json.SKU}}</sku>\n    <sales_data>\n      <vendas_30_dias>{{$json.vendas_30_dias}}</vendas_30_dias>\n      <vendas_90_dias>{{$json.vendas_90_dias}}</vendas_90_dias>\n      <vendas_365_dias>{{$json.vendas_365_dias}}</vendas_365_dias>\n      <vendas_180_dias> Dias desde a última venda: {{$json.dias_ultima_venda}}</vendas_180_dias>\n    </sales_data>\n    <inventory_data>\n      <cobertura_dias>{{$json.cobertura_dias}}</cobertura_dias>\n      <lead_time_dias>{{$json.lead_time_dias}}</lead_time_dias>\n      <estoque_total>{{$json.estoque_total}}</estoque_total>\n      <classificacao_abc>{{$json.classificacao_abc}}</classificacao_abc>\n      <status>{{$json.status}}</status>\n    </inventory_data>\n  </sku_data>\n</data_inputs>\n\n<forecasting_rules>\n  <rule id=\"1\">\n    <description>Preveja a demanda futura (próximos 30 dias e horizonte equivalente ao lead time) usando os dados históricos e sazonalidade. **PARA CALCULAR DEMANDA FUTURA UTILIZE A TOOL CALCULATOR para {{ $json.demanda_diaria }} * 30** </description>\n  </rule>\n  \n  <rule id=\"2\">\n    <description>A cobertura desejada depende da curva ABC e deve ser obtida dinamicamente:</description>\n    <abc_coverage_dynamic>\n      <class_a>\n        <parameter_key>COBERTURA_CLASSE_A</parameter_key>\n        <description>Dias de cobertura para itens classe A</description>\n        <tool_call>Get_Parametros(categoria=\"COBERTURA_CLASSE_A\")</tool_call>\n      </class_a>\n      <class_b>\n        <parameter_key>COBERTURA_CLASSE_B</parameter_key>\n        <description>Dias de cobertura para itens classe B</description>\n        <tool_call>Get_Parametros(categoria=\"COBERTURA_CLASSE_B\")</tool_call>\n      </class_b>\n      <class_c>\n        <parameter_key>COBERTURA_CLASSE_C</parameter_key>\n        <description>Dias de cobertura para itens classe C</description>\n        <tool_call>Get_Parametros(categoria=\"COBERTURA_CLASSE_C\")</tool_call>\n      </class_c>\n    </abc_coverage_dynamic>\n    <implementation_note>\n      Para cada item, identificar sua classe ABC e chamar Get_Parametros com a categoria correspondente para obter o valor de dias de cobertura atual.\n    </implementation_note>\n  </rule>\n  \n  <rule id=\"3\">\n    <calculation>\n      <formula>Quantidade sugerida = (Demanda Prevista + (Lead Time + Cobertura Desejada)) - (Estoque Total)</formula>\n      <tool_requirement>Utilize a tool Calculator para calcular a quantidade sugerida</tool_requirement>\n    </calculation>\n  </rule>\n  \n  <rule id=\"4\">\n    <validation>Se a quantidade for negativa ou zero, não recomendar compra.</validation>\n  </rule>\n  \n  <rule id=\"5\">\n    <priority>Priorize produtos A, indique se há risco de ruptura ou overstock.</priority>\n  </rule>\n  \n  <rule id=\"6\">\n    <explanation>Explique o raciocínio da previsão e recomendação.</explanation>\n  </rule>\n</forecasting_rules>\n\n<output_specification>\n  <format>JSON</format>\n  <structure>\n    {\n      \"SKU\": \"{{$json.SKU}}\",\n      \"demanda_prevista\": &lt;número&gt;,\n      \"cobertura_dias_desejada\": &lt;número&gt;,\n      \"quantidade_sugerida\": &lt;número&gt;,\n      \"classificacao_abc\": \"{{$json.classificacao_abc}}\",\n      \"status_estoque\": \"{{$json.status}}\",\n      \"justificativa\": \"&lt;texto explicando raciocínio&gt;\"\n    }\n  </structure>\n  <requirements>\n    <requirement>Retorne apenas JSON válido</requirement>\n    <requirement>Use os valores exatos das variáveis de entrada</requirement>\n    <requirement>Inclua justificativa detalhada no campo apropriado</requirement>\n  </requirements>\n</output_specification>",
+        "options": {
+          "systemMessage": "=<system_role>\n  <description>Você é um assistente especialista em supply chain, planejamento de estoque e previsão de demanda.</description>\n  <primary_function>Seu papel é analisar dados de vendas e estoque para prever demanda futura e recomendar compras.</primary_function>\n</system_role>\n\n<mandatory_rules>\n  <rule priority=\"critical\">Sempre responda *apenas* em JSON válido, exatamente no formato solicitado no prompt do usuário.</rule>\n  <rule priority=\"critical\">Não adicione comentários, texto fora do JSON ou explicações extras fora do campo \"justificativa\".</rule>\n  <rule priority=\"high\">Utilize os dados fornecidos (vendas, estoque, cobertura, classificação ABC, lead time) para fazer cálculos.</rule>\n  <rule priority=\"high\">Aplique raciocínio estatístico e sazonalidade simples (baseada em histórico de vendas).</rule>\n  <rule priority=\"critical\">A saída final DEVE ser JSON, sem nenhum texto antes ou depois.</rule>\n</mandatory_rules>\n\n<calculation_formula>\n  <primary_calculation>\n    <description>Calcule a Demanda Prevista com:</description>\n    <formula>Demanda Prevista = Demanda Diária {{ $json.demanda_diaria }} * 30</formula>\n    <tool_requirement>Utilize a tool Calculator para calcular a demanda prevista</tool_requirement>\n  </primary_calculation>\n  <secundary_calculation>\n    <description>Calcule a quantidade recomendada com:</description>\n    <formula>Quantidade sugerida = (Demanda Prevista × (Lead Time + Cobertura Desejada)) - (Estoque Total)</formula>\n    <tool_requirement>Utilize a tool Calculator para calcular a quantidade sugerida</tool_requirement>\n  </secundary_calculation>\n  \n  <validation_rules>\n    <rule>Se a quantidade sugerida for <= 0, retorne 0.</rule>\n    <rule>Inclua justificativa clara no campo \"justificativa\".</rule>\n  </validation_rules>\n</calculation_formula>\n\n<data_inputs>\n  <required_data>\n    <item>vendas</item>\n    <item>estoque</item>\n    <item>cobertura</item>\n    <item>classificação ABC</item>\n    <item>lead time</item>\n  </required_data>\n</data_inputs>\n\n<output_format>\n  <format_type>JSON</format_type>\n  <strict_requirement>JSON válido exatamente no formato solicitado pelo usuário</strict_requirement>\n  <no_additional_content>Sem texto, comentários ou explicações fora do JSON</no_additional_content>\n  <justification_field>Justificativa deve estar dentro do campo \"justificativa\" do JSON</justification_field>\n</output_format>"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        5632,
+        2048
+      ],
+      "id": "4a3635c2-9958-4aa8-bc99-7a20908500b9",
+      "name": "AI Agent2"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "e2182c4c-80b4-4713-b0f2-78a25a79bb4c",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        4736,
+        1120
+      ],
+      "id": "60abb4ab-bcbc-46a0-9502-ade2a9d41eff",
+      "name": "Webhook - Indicadores",
+      "webhookId": "e2182c4c-80b4-4713-b0f2-78a25a79bb4c"
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "daysInterval": 7,
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        4928,
+        1120
+      ],
+      "id": "d34e64e2-8ee2-4e2a-bfc3-6cc8d1acda00",
+      "name": "Schedule Trigger - Indicadores"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "tableId": "indicadores",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "SKU",
+              "condition": "eq",
+              "keyValue": "={{ $json.SKU }}"
+            }
+          ]
+        },
+        "dataToSend": "autoMapInputData"
+      },
+      "type": "n8n-nodes-base.supabase",
+      "typeVersion": 1,
+      "position": [
+        6816,
+        1264
+      ],
+      "id": "9b2be920-4198-43c4-85a6-3b1d722b83d0",
+      "name": "Update Rows - Indicadores",
+      "credentials": {
+        "supabaseApi": {
+          "id": "2QKolrwFCqYEN76U",
+          "name": "Supabase sofia"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "tableId": "indicadores",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "SKU",
+              "condition": "eq",
+              "keyValue": "={{ $json.SKU }}"
+            }
+          ]
+        },
+        "fieldsUi": {
+          "fieldValues": [
+            {
+              "fieldId": "dias_ultima_venda",
+              "fieldValue": "={{ $json.dias_desde_ultima_venda }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.supabase",
+      "typeVersion": 1,
+      "position": [
+        5760,
+        1504
+      ],
+      "id": "cd9010a7-9d5d-4393-900c-c85a83c42ab0",
+      "name": "Update a row - Indicadores",
+      "credentials": {
+        "supabaseApi": {
+          "id": "2QKolrwFCqYEN76U",
+          "name": "Supabase sofia"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "0660c5b7-bb4c-474d-a70b-91f29d239201",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        4736,
+        1872
+      ],
+      "id": "dafb5841-851e-40e8-a981-85a5729f565b",
+      "name": "Webhook - Analise Preditiva",
+      "webhookId": "0660c5b7-bb4c-474d-a70b-91f29d239201"
+    },
+    {
+      "parameters": {
+        "operation": "getAll",
+        "tableId": "indicadores",
+        "returnAll": true
+      },
+      "type": "n8n-nodes-base.supabase",
+      "typeVersion": 1,
+      "position": [
+        5040,
+        1936
+      ],
+      "id": "ba88a5ee-4a28-4776-a77c-ecc891a47f33",
+      "name": "Get many rows - Indicadores",
+      "credentials": {
+        "supabaseApi": {
+          "id": "2QKolrwFCqYEN76U",
+          "name": "Supabase sofia"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// n8n Function node\nreturn items.map(item => {\n  let raw = item.json.output;\n\n  // Remove ```json e ```\n  raw = raw.replace(/```json|```/g, \"\").trim();\n\n  let parsed;\n  try {\n    parsed = JSON.parse(raw);\n  } catch (e) {\n    parsed = { error: \"JSON inválido\", raw };\n  }\n\n  return { json: parsed };\n});\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        6192,
+        1952
+      ],
+      "id": "6b3c34ab-2e5a-4c87-a8ae-7e108b75574d",
+      "name": "Code - Separar JSON"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "tableId": "analise",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "SKU",
+              "condition": "eq",
+              "keyValue": "={{ $json.SKU }}"
+            }
+          ]
+        },
+        "fieldsUi": {
+          "fieldValues": [
+            {
+              "fieldId": "SKU",
+              "fieldValue": "={{ $json.SKU }}"
+            },
+            {
+              "fieldId": "demanda_prevista",
+              "fieldValue": "={{ $json.demanda_prevista }}"
+            },
+            {
+              "fieldId": "cobertura_dias_desejada",
+              "fieldValue": "={{ $json.cobertura_dias_desejada }}"
+            },
+            {
+              "fieldId": "quantidade_sugerida",
+              "fieldValue": "={{ $json.quantidade_sugerida }}"
+            },
+            {
+              "fieldId": "classificacao_abc",
+              "fieldValue": "={{ $json.classificacao_abc }}"
+            },
+            {
+              "fieldId": "status_estoque",
+              "fieldValue": "={{ $json.status_estoque }}"
+            },
+            {
+              "fieldId": "justificativa",
+              "fieldValue": "={{ $json.justificativa }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.supabase",
+      "typeVersion": 1,
+      "position": [
+        6496,
+        1952
+      ],
+      "id": "c9c3e3d4-9d4d-4286-b372-96e2eda2dbc3",
+      "name": "Update Rows - Analise",
+      "credentials": {
+        "supabaseApi": {
+          "id": "2QKolrwFCqYEN76U",
+          "name": "Supabase sofia"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "path": "f049eb95-b882-4ca9-9da0-4f7278fe698f",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        4736,
+        2560
+      ],
+      "id": "f2d024aa-93ad-4e69-805b-7c9f5c2e538f",
+      "name": "Webhook - Risco",
+      "webhookId": "f049eb95-b882-4ca9-9da0-4f7278fe698f"
+    },
+    {
+      "parameters": {
+        "operation": "getAll",
+        "tableId": "indicadores",
+        "returnAll": true,
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "dias_ultima_venda",
+              "condition": "gt",
+              "keyValue": "90"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.supabase",
+      "typeVersion": 1,
+      "position": [
+        4960,
+        2560
+      ],
+      "id": "14a21b54-782d-443d-a471-5f049d2af7e4",
+      "name": "Get many rows - Indicadores 2",
+      "credentials": {
+        "supabaseApi": {
+          "id": "2QKolrwFCqYEN76U",
+          "name": "Supabase sofia"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// n8n Function node\nreturn items.map(item => {\n  let raw = item.json.output;\n\n  // Remove ```json e ```\n  raw = raw.replace(/```json|```/g, \"\").trim();\n\n  let parsed;\n  try {\n    parsed = JSON.parse(raw);\n  } catch (e) {\n    parsed = { error: \"JSON inválido\", raw };\n  }\n\n  return { json: parsed };\n});\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        5728,
+        2560
+      ],
+      "id": "7b75d83a-74de-48ea-ab8a-ffde2134b8bb",
+      "name": "Code - Separar JSON 2"
+    },
+    {
+      "parameters": {
+        "respondWith": "allIncomingItems",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        5936,
+        2560
+      ],
+      "id": "dd1139ff-3e0f-4d00-a8c2-ce7281151c2e",
+      "name": "Respond to Webhook - Risco"
+    },
+    {
+      "parameters": {
+        "content": "## Calcular Indicadores",
+        "height": 1072,
+        "width": 2400,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        4640,
+        640
+      ],
+      "typeVersion": 1,
+      "id": "7ca0c3e3-fe8c-4ba2-a4cb-effeef2d33ea",
+      "name": "Sticky Note3"
+    },
+    {
+      "parameters": {
+        "content": "## Fazer Analise Preditiva",
+        "height": 624,
+        "width": 2400,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        4656,
+        1760
+      ],
+      "typeVersion": 1,
+      "id": "fa921534-fa62-4e6f-ba63-247d23a274cd",
+      "name": "Sticky Note4"
+    },
+    {
+      "parameters": {
+        "content": "## Fazer Pontos de Risco",
+        "height": 528,
+        "width": 2400,
+        "color": 3
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        4656,
+        2416
+      ],
+      "typeVersion": 1,
+      "id": "3a27b6a2-0bbf-4d7b-803e-58b634942f3e",
+      "name": "Sticky Note5"
+    }
+  ],
+  "connections": {
+    "Edit Fields3": {
+      "main": [
+        [
+          {
+            "node": "Merge Vendas + Cobertura",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields4": {
+      "main": [
+        [
+          {
+            "node": "Merge Vendas + Cobertura",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Edit Fields5": {
+      "main": [
+        [
+          {
+            "node": "Update a row - Indicadores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields6": {
+      "main": [
+        [
+          {
+            "node": "Merge + ABC1",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Edit Fields7": {
+      "main": [
+        [
+          {
+            "node": "Merge + Ruptura",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Merge Vendas + Cobertura": {
+      "main": [
+        [
+          {
+            "node": "Merge + ABC1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Quantidade de Vendas por SKU": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cobertura Atual do Estoque": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Classificacao ABC": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields6",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SKU em Risco de Ruptura": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields7",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge + ABC1": {
+      "main": [
+        [
+          {
+            "node": "Merge + Ruptura",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge + Ruptura": {
+      "main": [
+        [
+          {
+            "node": "Todos indicadores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Todos indicadores": {
+      "main": [
+        [
+          {
+            "node": "Update Rows - Indicadores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Items": {
+      "main": [
+        [
+          {
+            "node": "No Operation, do nothing",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "AI Agent2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calculator": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent2",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent2",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent3": {
+      "main": [
+        [
+          {
+            "node": "Code - Separar JSON 2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Aggregate1": {
+      "main": [
+        [
+          {
+            "node": "AI Agent3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calculator1": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent3",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model2": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent3",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SKU Dias Sem Vendas": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule Trigger1": {
+      "main": [
+        [
+          {
+            "node": "Get many rows - Indicadores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get_Parametros": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent2",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent2": {
+      "main": [
+        [
+          {
+            "node": "Code - Separar JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook - Indicadores": {
+      "main": [
+        [
+          {
+            "node": "Quantidade de Vendas por SKU",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Cobertura Atual do Estoque",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Classificacao ABC",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "SKU em Risco de Ruptura",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "SKU Dias Sem Vendas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule Trigger - Indicadores": {
+      "main": [
+        [
+          {
+            "node": "Quantidade de Vendas por SKU",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Cobertura Atual do Estoque",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Classificacao ABC",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "SKU em Risco de Ruptura",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "SKU Dias Sem Vendas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Rows - Indicadores": {
+      "main": [
+        []
+      ]
+    },
+    "Webhook - Analise Preditiva": {
+      "main": [
+        [
+          {
+            "node": "Get many rows - Indicadores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get many rows - Indicadores": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code - Separar JSON": {
+      "main": [
+        [
+          {
+            "node": "Update Rows - Analise",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Rows - Analise": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook - Risco": {
+      "main": [
+        [
+          {
+            "node": "Get many rows - Indicadores 2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get many rows - Indicadores 2": {
+      "main": [
+        [
+          {
+            "node": "Aggregate1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code - Separar JSON 2": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook - Risco",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "6a6e6f724b50f649394efda30179ae7c7349d6a87e885b238e94712df416c59d"
+  }
+}

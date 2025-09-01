@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StockWatch Analytics</title>
+    <meta name="description" content="Dashboard profissional para controle de estoque e análise de vendas" />
+    <meta name="author" content="Sofia Petersen" />
+
+    <meta property="og:title" content="StockWatch Analytics" />
+    <meta property="og:description" content="Dashboard profissional para controle de estoque e análise de vendas" />
+    
+    <script>
+      // Prevent FOUC (Flash of Unstyled Content) by setting theme before React loads
+      try {
+        const theme = localStorage.getItem('theme') || 'dark';
+        document.documentElement.className = theme;
+      } catch (e) {
+        document.documentElement.className = 'dark';
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

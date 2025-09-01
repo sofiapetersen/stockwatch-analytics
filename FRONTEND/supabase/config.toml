@@ -1,0 +1,4 @@
+project_id = "cfxzbfpwgupsogcfagvf"
+
+[functions.webhook]
+verify_jwt = false

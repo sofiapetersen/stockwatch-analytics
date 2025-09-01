@@ -1,0 +1,6 @@
+tipo_parametro,categoria,valor
+cobertura_curva,A,45
+cobertura_curva,B,60
+cobertura_curva,C,90
+overstock_alerta,geral,150
+overstock_critico,geral,180
